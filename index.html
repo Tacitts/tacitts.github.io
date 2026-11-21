@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Necesse Map Viewer</title>
+<meta name="description" content="See your whole Necesse world in your browser: villages, dungeons, temples, chests and their loot, with unexplored areas generated from your world seed. Your save never leaves your computer.">
+<link rel="canonical" href="https://tacitts.github.io/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/images/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta name="theme-color" content="#0d1619">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Necesse Map Viewer">
+<meta property="og:title" content="Necesse Map Viewer">
+<meta property="og:description" content="See your whole Necesse world in your browser: villages, dungeons, temples, chests and their loot, with unexplored areas generated from your world seed.">
+<meta property="og:url" content="https://tacitts.github.io/">
+<meta property="og:image" content="https://tacitts.github.io/images/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebSite", "name": "Necesse Map Viewer", "alternateName": ["Tacitts", "tacitts.github.io"], "url": "https://tacitts.github.io/"}
+</script>
+<script data-goatcounter="https://tacitts.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+  :root {
+    --bg: #e9eeee; --surface: #f9fbfb; --line: #cfd8d9; --fg: #172224; --muted: #566669;
+    --accent: #0d7a70; --accent-fg: #ffffff;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0c1315; --surface: #141d20; --line: #253337; --fg: #e4ecee; --muted: #8b9da1; --accent: #4fd1c0; --accent-fg: #04201c; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 48px 16px 40px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+  .brand img { width: 48px; height: 48px; image-rendering: pixelated; }
+  h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); line-height: 1.15; letter-spacing: -.01em; }
+  .lead { margin: 0 0 24px; max-width: 46em; font-size: 18px; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 8px; border: 1px solid var(--line);
+    font-weight: 600; text-decoration: none; color: var(--fg); background: var(--surface); }
+  .btn:hover, .btn:focus-visible { border-color: var(--muted); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+  .btn.primary:hover, .btn.primary:focus-visible { filter: brightness(1.08); }
+  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  figure { margin: 0 0 32px; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+  h2 { font-size: 20px; margin: 0 0 10px; }
+  ul { margin: 0 0 28px; padding-left: 1.2em; }
+  li { margin-bottom: 6px; }
+  code { font: 14px ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; overflow-wrap: anywhere; }
+  footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 14px; color: var(--muted); }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="/images/icon-96.png" alt="" width="48" height="48"><h1>Necesse Map Viewer</h1></div>
+  <p class="lead">See your whole Necesse world in your browser: villages, dungeons, temples, chests and their loot, with the areas you haven't explored yet generated from your world's seed.</p>
+  <div class="actions">
+    <a class="btn primary" href="/necesse-map-viewer/">Open the map viewer</a>
+    <a class="btn" href="https://github.com/Tacitts/necesse-map-viewer">Source on GitHub</a>
+  </div>
+  <figure><img src="/images/preview.png" width="1200" height="630" alt="The viewer showing a Necesse world map, with its structures listed beside it"></figure>
+
+  <h2>What it shows</h2>
+  <ul>
+    <li>Your saved world on the Surface, Cave and Deep Cave layers.</li>
+    <li>The rest of the world filled in from your seed, using a port of the game's own world generator (Necesse 1.3.3).</li>
+    <li>Villages, pirate villages, dungeon entrances, boss arenas, crypts, temples, mines and more, drawn tile by tile.</li>
+    <li>Chests and their loot, including chests you haven't found yet, with an item search.</li>
+  </ul>
+
+  <h2>How to use it</h2>
+  <ul>
+    <li>Find your world save. On Windows it is in <code>%APPDATA%\Necesse\saves\worlds</code>.</li>
+    <li>Open the viewer and choose your world's <code>.zip</code> file. Your save is read in your own browser and never uploaded.</li>
+  </ul>
+
+  <footer>Made by Tacitts. Not affiliated with the makers of Necesse. <a href="https://github.com/Tacitts/necesse-map-viewer/issues/new">Report a problem</a></footer>
+</main>
+</body>
+</html>
